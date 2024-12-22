@@ -30,4 +30,8 @@ En la siguiente imagen se puede ver que se han resuelto 5 problemas con los camb
 
 ![image](https://github.com/user-attachments/assets/6063cdc2-7da2-46e0-b33f-ba02bc3fc538)
 
+En el Activity puede verse lo siguiente:
+
+![image](https://github.com/user-attachments/assets/0c2e2cc7-766a-45a1-b8c5-95baddc935b7)
+
 
