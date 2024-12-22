@@ -21,7 +21,6 @@ Este error se encuentra en API_Contenidos/swagger_server/models/base_model_.py, 
 El error se encuentra en API_Contenidos/swagger_server/test/test_capitulos_controller.py, en la línea:
 '/series/{id}/temporadas/{temporadaId}/capitulos'.format(id='id_example', temporada_id='temporada_id_example')
 Este error se da porque en el format no hay una asignación para “temporadaId”. Para solucionar este error se cambia “temporada_id” por “temporadaId”.
-
 ##
 Finalmente, con todos los errores solucionados, vamos a la rama main y hacemos un merge con develop, para que se vuelva a ejecutar el análisis de sonar cloud y muestre si los problemas se han resuelto.
 
