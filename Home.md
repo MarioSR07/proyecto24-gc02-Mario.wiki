@@ -32,6 +32,6 @@ En la siguiente imagen se puede ver que se han resuelto 5 problemas con los camb
 
 En el Activity puede verse lo siguiente:
 
-![image](https://github.com/user-attachments/assets/0c2e2cc7-766a-45a1-b8c5-95baddc935b7)
+![image](https://github.com/user-attachments/assets/cdbfe00e-f572-4d16-8cf9-f14fdd561f26)
 
 
