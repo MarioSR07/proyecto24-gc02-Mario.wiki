@@ -1,3 +1,4 @@
+# DOCUMENTACIÓN PRÁCTICA 4 SONAR CLOUD
 Para esta práctica se trabaja sobre un nuevo repositorio, que se crea haciendo un fork al repositorio de la asignatura de gps. En mi caso el repositorio lo he llamado proyecto24-gc02-Mario.
 
 Lo primero es añadir sonar cloud en el repositorio usando github actions, tal y como se explica en el tema 6 de la asignatura. Posteriormente, debemos vincular jira con este nuevo repositorio, lo cual nos permitirá crear las tareas en las que realizaremos la corrección de los fallos.
