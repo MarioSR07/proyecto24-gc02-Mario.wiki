@@ -9,7 +9,7 @@ Una vez solucionado el error se realiza el commit correspondiente (como lo indic
 
 ## ERRORES A CORREGUIR
 ### Rename function "dbGetActors" to match the regular expression ^[a-z_][a-z0-9_]*$.
-Lo primero ha sido crear una tarea en jira para hacer la corrección del error. Esta tarea estará vinculada con la rama con el mismo nombre en el github. Sobre esta rama se solucionará el fallo que se encuentra en API_Contenidos/dbconnection_contenidos.py, la resolución de este problema consiste en cambiar el nombre de la función para que coincida con la expresión indicada. De este modo, el nuevo nombre es db_get_actors. Para que la aplicación no tenga fallos, las llamadas a dbGetActors deben ser sustituidas por su nuevo nombre.
+Sobre la rama correspondiente, se solucionará el fallo que se encuentra en API_Contenidos/dbconnection_contenidos.py, la resolución de este problema consiste en cambiar el nombre de la función para que coincida con la expresión indicada. De este modo, el nuevo nombre es db_get_actors. Para que la aplicación no tenga fallos, las llamadas a dbGetActors deben ser sustituidas por su nuevo nombre.
 
 ### Define a constant instead of duplicating this literal "Total actores:" 3 times.
 Este error se da porque “Total actores:” se ha repetido 3 veces en el código de API_Contenidos/dbconnection_contenidos.py. Esta línea solo se usa para mostar en la consola que datos son los que se muestran, como no es necesario para la funcionalidad del proyecto se ha optado por eliminar las líneas.
