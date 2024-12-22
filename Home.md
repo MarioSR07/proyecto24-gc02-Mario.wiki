@@ -8,16 +8,16 @@ Una vez hecho todo esto, en jira procedemos a crear una tarea para cada error qu
 Una vez solucionado el error se realiza el commit correspondiente (como lo indica la tarea de jira), y después se va a la rama develop y se hace un merge con la última rama en la que hemos trabajado.
 
 Los errores que se van a resolver son los indicados a continuación:
-### Rename function "dbGetActors" to match the regular expression ^[a-z_][a-z0-9_]*$.
+## Rename function "dbGetActors" to match the regular expression ^[a-z_][a-z0-9_]*$.
 Lo primero ha sido crear una tarea en jira para hacer la corrección del error. Esta tarea estará vinculada con la rama con el mismo nombre en el github. Sobre esta rama se solucionará el fallo que se encuentra en API_Contenidos/dbconnection_contenidos.py, la resolución de este problema consiste en cambiar el nombre de la función para que coincida con la expresión indicada. De este modo, el nuevo nombre es db_get_actors. Para que la aplicación no tenga fallos, las llamadas a dbGetActors deben ser sustituidas por su nuevo nombre.
 
-### Define a constant instead of duplicating this literal "Total actores:" 3 times.
+## Define a constant instead of duplicating this literal "Total actores:" 3 times.
 Este error se da porque “Total actores:” se ha repetido 3 veces en el código de API_Contenidos/dbconnection_contenidos.py. Esta línea solo se usa para mostar en la consola que datos son los que se muestran, como no es necesario para la funcionalidad del proyecto se ha optado por eliminar las líneas.
 
-### Use the opposite operator ("!=") instead.
+## Use the opposite operator ("!=") instead.
 Este error se encuentra en API_Contenidos/swagger_server/models/base_model_.py, y surge porque en lugar de usar la expresión “!=” lo que se usa es “not self == other”. Por lo tanto para solucionar esto bastaría con cambiar esa línea a “self != other”.
 
-### Provide a value for field "temporadaId".
+## Provide a value for field "temporadaId".
 El error se encuentra en API_Contenidos/swagger_server/test/test_capitulos_controller.py, en la línea:
 '/series/{id}/temporadas/{temporadaId}/capitulos'.format(id='id_example', temporada_id='temporada_id_example')
 Este error se da porque en el format no hay una asignación para “temporadaId”. Para solucionar este error se cambia “temporada_id” por “temporadaId”.
