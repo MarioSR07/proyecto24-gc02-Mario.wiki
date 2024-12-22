@@ -27,4 +27,6 @@ Finalmente, con todos los errores solucionados, vamos a la rama main y hacemos u
 
 En la siguiente imagen se puede ver que se han resuelto 5 problemas con los cambios que se han realizado.
 
+![image](https://github.com/user-attachments/assets/6063cdc2-7da2-46e0-b33f-ba02bc3fc538)
+
 
