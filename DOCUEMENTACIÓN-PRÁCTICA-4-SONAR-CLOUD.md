@@ -1,7 +1,11 @@
-Para esta práctica se trabaja sobre un nuevo repositorio, que se crea haciendo un fork al repositorio de la asignatura de gps. En mi caso el repositorio lo he llamado proyecto24-gc02-Mario. 
+Para esta práctica se trabaja sobre un nuevo repositorio, que se crea haciendo un fork al repositorio de la asignatura de gps. En mi caso el repositorio lo he llamado proyecto24-gc02-Mario.
+
 Lo primero es añadir sonar cloud en el repositorio usando github actions, tal y como se explica en el tema 6 de la asignatura. Posteriormente, debemos vincular jira con este nuevo repositorio, lo cual nos permitirá crear las tareas en las que realizaremos la corrección de los fallos.
+
 Una vez hecho todo esto, en jira procedemos a crear una tarea para cada error que tengamos asignado. Desde estas tareas, se crearán las ramas donde se trabajará para corregir cada uno de los errores (un error por rama). Las ramas que se crean en el repositorio están vinculadas con la tarea correspondiente de jira.
-Una vez solucionado el error se realiza el commit correspondiente (como lo indica la tarea de jira), y después se va a la rama develop y se hace un merge con la última rama en la que hemos trabajado. 
+
+Una vez solucionado el error se realiza el commit correspondiente (como lo indica la tarea de jira), y después se va a la rama develop y se hace un merge con la última rama en la que hemos trabajado.
+
 Los errores que se van a resolver son los indicados a continuación:
 ### Rename function "dbGetActors" to match the regular expression ^[a-z_][a-z0-9_]*$.
 Lo primero ha sido crear una tarea en jira para hacer la corrección del error. Esta tarea estará vinculada con la rama con el mismo nombre en el github. Sobre esta rama se solucionará el fallo que se encuentra en API_Contenidos/dbconnection_contenidos.py, la resolución de este problema consiste en cambiar el nombre de la función para que coincida con la expresión indicada. De este modo, el nuevo nombre es db_get_actors. Para que la aplicación no tenga fallos, las llamadas a dbGetActors deben ser sustituidas por su nuevo nombre.
